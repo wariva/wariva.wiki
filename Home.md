@@ -9,6 +9,22 @@ Wariva is a delightfully simple async communication platform. It's fast, free, a
 * **Powerful & extensible.** Customize, extend, and integrate Wariva to suit your community. Wariva’s architecture is amazingly flexible.
 * **Free & Open.** Wariva is released under the [MIT license](https://github.com/wariva/wariva/blob/main/LICENSE).
 
+## Help
+
+Wariva is [free, open](https://github.com/wariva/wariva) source software, maintained and governed by volunteers. We rely on community contributions to help us improve and expand.
+
+If you consider, you can help the project in a lot of different ways, which include:
+
+* 🧑‍💻
+* 🧩
+* 🌐
+* 💸
+* 🧑‍🤝‍🧑
+* 🐛
+* 📣
+
+Wariva wouldn't be possible without our phenomenal community. If you're interested in contributing, see our [developer contribution](https://github.com/wariva/wariva/contributors).
+
 ## Wondering about the name?
 
 [Wa’riwa](https://www.dicionariotupiguarani.com.br/dicionario/wariwa/) is a dark-colored, bearded monkey that lives in São Paulo, Brazil.
